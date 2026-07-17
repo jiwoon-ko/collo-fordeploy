@@ -1,0 +1,296 @@
+/* Sentinel Arena - Full-Stack Dynamic Styling Extension */
+
+/* 1. Authentication Portal */
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f3ff 0%, #eef2ff 100%);
+  padding: 20px;
+}
+.auth-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(104, 87, 231, 0.08);
+  width: 100%;
+  max-width: 400px;
+  padding: 35px 30px;
+}
+.auth-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #171a25;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.auth-title span {
+  color: #6857e7;
+}
+.auth-tabs {
+  display: flex;
+  border-bottom: 2px solid #e2e8f0;
+  margin-bottom: 25px;
+}
+.auth-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  font-weight: 700;
+  font-size: 13px;
+  color: #717586;
+  padding-bottom: 12px;
+  cursor: pointer;
+  text-align: center;
+  transition: color 0.2s;
+}
+.auth-tab.active {
+  color: #6857e7;
+  border-bottom: 2px solid #6857e7;
+  margin-bottom: -2px;
+}
+.auth-group {
+  margin-bottom: 18px;
+}
+.auth-label {
+  display: block;
+  font-weight: 700;
+  font-size: 10px;
+  color: #575c6a;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.auth-input {
+  width: 100%;
+  border: 1px solid #dedfe6;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.auth-input:focus {
+  border-color: #6857e7;
+  box-shadow: 0 0 0 3px rgba(104, 87, 231, 0.1);
+}
+.auth-btn {
+  width: 100%;
+  background: #6857e7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(104, 87, 231, 0.15);
+  transition: background 0.2s, transform 0.1s;
+}
+.auth-btn:hover {
+  background: #4e42bd;
+}
+.auth-btn:active {
+  transform: scale(0.98);
+}
+.auth-guest-btn {
+  width: 100%;
+  background: transparent;
+  color: #6857e7;
+  border: 1px solid #c7c1f8;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 600;
+  font-size: 12px;
+  margin-top: 15px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.2s;
+}
+.auth-guest-btn:hover {
+  background: #f5f3ff;
+}
+.auth-error {
+  background: #fdf2f2;
+  border: 1px solid #fde8e8;
+  color: #ec5959;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 11px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* 2. Interactive Flow Map Animation */
+.flow-nodes > div.pulse-exploit {
+  animation: pulse-exploit-anim 1.5s infinite;
+  border-color: #ec5959 !important;
+  background: #fff5f5 !important;
+}
+.flow-nodes > div.pulse-defend {
+  animation: pulse-defend-anim 1.5s infinite;
+  border-color: #38b2ac !important;
+  background: #f0fdfa !important;
+}
+@keyframes pulse-exploit-anim {
+  0% { box-shadow: 0 0 0 0 rgba(236, 89, 89, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(236, 89, 89, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(236, 89, 89, 0); }
+}
+@keyframes pulse-defend-anim {
+  0% { box-shadow: 0 0 0 0 rgba(56, 178, 172, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(56, 178, 172, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(56, 178, 172, 0); }
+}
+.visual-alert {
+  margin-top: 15px;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  animation: fadeIn 0.3s;
+}
+.visual-alert.danger {
+  background: #fff5f5;
+  border: 1px solid #fed7d7;
+  color: #c53030;
+}
+.visual-alert.success {
+  background: #f0fdfa;
+  border: 1px solid #b2f5ea;
+  color: #234e52;
+}
+.visual-alert-pulse {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: alert-blink 1s infinite alternate;
+}
+@keyframes alert-blink {
+  from { opacity: 0.3; }
+  to { opacity: 1; }
+}
+
+/* 3. AI Challenge Generator Loader */
+.ai-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: #fafafa;
+  border: 1px dashed #cbd5e0;
+  border-radius: 8px;
+  margin-top: 20px;
+  animation: pulse-border 2s infinite;
+}
+.ai-spinner {
+  border: 3px solid rgba(104, 87, 231, 0.1);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border-left-color: #6857e7;
+  animation: spin 1s linear infinite;
+  margin-bottom: 12px;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+@keyframes pulse-border {
+  0% { border-color: #cbd5e0; }
+  50% { border-color: #6857e7; }
+  100% { border-color: #cbd5e0; }
+}
+
+/* 4. Admin Solution Details Drawer */
+.solution-details {
+  width: 100%;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 12px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #334155;
+  animation: slideDown 0.25s ease-out;
+}
+.solution-details h4 {
+  margin: 12px 0 6px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: #475569;
+}
+.solution-details h4:first-child {
+  margin-top: 0;
+}
+.solution-details pre {
+  background: #1e293b;
+  color: #e2e8f0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  margin: 8px 0;
+}
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 5. Utility Styles */
+.nav-item.guest-mode {
+  border: 1px dashed rgba(104, 87, 231, 0.4);
+}
+.logout-btn {
+  background: transparent;
+  color: #aeb1c5;
+  border: 0;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.2s;
+  margin-left: 10px;
+}
+.logout-btn:hover {
+  color: #f56565;
+}
+.loading-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  color: #717586;
+  font-size: 12px;
+  gap: 8px;
+}
+.provider-select {
+  background: #2a2d43;
+  border: 1px solid #3a3d55;
+  color: #e8e8f0;
+  border-radius: 5px;
+  padding: 10px;
+  font: 11px 'DM Mono';
+  outline-color: #7163e4;
+  margin-bottom: 10px;
+  width: 100%;
+}
+.api-card label {
+  display: block;
+  font: 700 9px Manrope;
+  color: #aea5ff;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
