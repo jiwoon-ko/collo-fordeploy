@@ -629,7 +629,18 @@ function Arena({
   return (
     <div className="arena-page">
       <div className="arena-head">
-        <button className="back" onClick={() => window.history.back() || notify('목록에서 챌린지를 선택하세요.')}>←</button>
+        <button
+          className="back"
+          onClick={() => {
+            if (window.history.length > 1) {
+              window.history.back();
+            } else {
+              notify('목록에서 챌린지를 선택하세요.');
+            }
+          }}
+        >
+          ←
+        </button>
         <div>
           <span className="eyebrow"><i /> {challenge.category} · {challenge.level.toUpperCase()}</span>
           <h1>{challenge.title}</h1>
