@@ -4,7 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"npm run server\" \"vite\"",
+    "dev": "vite",
+    "dev:full": "concurrently \"npm run server\" \"vite\"",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "server": "node server.js",

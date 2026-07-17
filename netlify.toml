@@ -1,11 +1,68 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  functions = "netlify/functions"
 
 [build.environment]
   NODE_VERSION = "20"
 
+# Auth API
+[[redirects]]
+  from = "/api/auth/register"
+  to = "/.netlify/functions/auth/register"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/auth/login"
+  to = "/.netlify/functions/auth/login"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/auth/me"
+  to = "/.netlify/functions/me"
+  status = 200
+  force = true
+
+# Challenges API
+[[redirects]]
+  from = "/api/challenges"
+  to = "/.netlify/functions/challenges"
+  status = 200
+  force = true
+
+# Flag Submission API
+[[redirects]]
+  from = "/api/challenges/:id/submit"
+  to = "/.netlify/functions/submit/:id"
+  status = 200
+  force = true
+
+# Rankings API
+[[redirects]]
+  from = "/api/rankings"
+  to = "/.netlify/functions/rankings"
+  status = 200
+  force = true
+
+# AI Coach API
+[[redirects]]
+  from = "/api/ai/coach"
+  to = "/.netlify/functions/coach"
+  status = 200
+  force = true
+
+# AI Generate Challenge API
+[[redirects]]
+  from = "/api/ai/generate-challenge"
+  to = "/.netlify/functions/generate-challenge"
+  status = 200
+  force = true
+
+# SPA fallback - must be last
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+
